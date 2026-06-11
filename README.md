@@ -105,8 +105,8 @@ GET /api/pokemon/comparar?p1=pikachu&p2=charizard
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU-USUARIO/TU-REPOSITORIO.git
-cd TU-REPOSITORIO
+git clone https://github.com/Cuellarc/Practica_consumoAPIs_pokemon
+cd Practica_consumoAPIs_pokemon
 ```
 
 ### 2. Ejecutar el backend
@@ -130,7 +130,7 @@ Disponible en `http://localhost:5173`
 
 ## Flujo de uso
 
-1. Iniciá el backend
+1. Inicia el backend
 2. Iniciá el frontend
 3. Buscá un pokémon por nombre
 4. Explorá la lista paginada
