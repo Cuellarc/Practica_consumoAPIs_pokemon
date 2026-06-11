@@ -1,0 +1,11 @@
+# Maven / Java build output
+target/
+*.class
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
